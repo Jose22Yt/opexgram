@@ -1,0 +1,109 @@
+.class Lorg/telegram/ui/Components/ChatAttachAlert$37;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lorg/telegram/ui/Components/MentionsContainerView$Delegate;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lorg/telegram/ui/Components/ChatAttachAlert;->createMentionsContainer()V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1
+    name = null
+.end annotation
+
+
+# instance fields
+.field final synthetic this$0:Lorg/telegram/ui/Components/ChatAttachAlert;
+
+
+# direct methods
+.method public constructor <init>(Lorg/telegram/ui/Components/ChatAttachAlert;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lorg/telegram/ui/Components/ChatAttachAlert$37;->this$0:Lorg/telegram/ui/Components/ChatAttachAlert;
+
+    .line 3
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 6
+    return-void
+.end method
+
+
+# virtual methods
+.method public final synthetic addEmojiToRecent(Ljava/lang/String;)V
+    .locals 0
+
+    .line 1
+    invoke-static {p0, p1}, Lorg/telegram/ui/Components/sh;->a(Lorg/telegram/ui/Components/MentionsContainerView$Delegate;Ljava/lang/String;)V
+
+    return-void
+.end method
+
+.method public getFontMetrics()Landroid/graphics/Paint$FontMetricsInt;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lorg/telegram/ui/Components/ChatAttachAlert$37;->this$0:Lorg/telegram/ui/Components/ChatAttachAlert;
+
+    .line 3
+    iget-object v0, v0, Lorg/telegram/ui/Components/ChatAttachAlert;->commentTextView:Lorg/telegram/ui/Components/EditTextEmoji;
+
+    .line 5
+    invoke-virtual {v0}, Lorg/telegram/ui/Components/EditTextEmoji;->getEditText()Lorg/telegram/ui/Components/EditTextCaption;
+
+    .line 8
+    move-result-object v0
+
+    .line 9
+    invoke-virtual {v0}, Landroid/widget/TextView;->getPaint()Landroid/text/TextPaint;
+
+    .line 12
+    move-result-object v0
+
+    .line 13
+    invoke-virtual {v0}, Landroid/graphics/Paint;->getFontMetricsInt()Landroid/graphics/Paint$FontMetricsInt;
+
+    .line 16
+    move-result-object v0
+
+    .line 17
+    return-object v0
+.end method
+
+.method public final synthetic onStickerSelected(Lorg/telegram/tgnet/TLRPC$TL_document;Ljava/lang/String;Ljava/lang/Object;)V
+    .locals 0
+
+    .line 1
+    invoke-static {p0, p1, p2, p3}, Lorg/telegram/ui/Components/sh;->b(Lorg/telegram/ui/Components/MentionsContainerView$Delegate;Lorg/telegram/tgnet/TLRPC$TL_document;Ljava/lang/String;Ljava/lang/Object;)V
+
+    return-void
+.end method
+
+.method public replaceText(IILjava/lang/CharSequence;Z)V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lorg/telegram/ui/Components/ChatAttachAlert$37;->this$0:Lorg/telegram/ui/Components/ChatAttachAlert;
+
+    .line 3
+    invoke-static {v0, p1, p2, p3, p4}, Lorg/telegram/ui/Components/ChatAttachAlert;->access$19000(Lorg/telegram/ui/Components/ChatAttachAlert;IILjava/lang/CharSequence;Z)V
+
+    .line 6
+    return-void
+.end method
+
+.method public final synthetic sendBotInlineResult(Lorg/telegram/tgnet/TLRPC$BotInlineResult;ZI)V
+    .locals 0
+
+    .line 1
+    invoke-static {p0, p1, p2, p3}, Lorg/telegram/ui/Components/sh;->c(Lorg/telegram/ui/Components/MentionsContainerView$Delegate;Lorg/telegram/tgnet/TLRPC$BotInlineResult;ZI)V
+
+    return-void
+.end method

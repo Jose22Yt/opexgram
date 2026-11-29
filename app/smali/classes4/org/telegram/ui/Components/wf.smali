@@ -1,0 +1,42 @@
+.class public final synthetic Lorg/telegram/ui/Components/wf;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Landroid/graphics/SurfaceTexture$OnFrameAvailableListener;
+
+
+# instance fields
+.field public final synthetic a:Lorg/telegram/ui/Components/InstantCameraView$CameraGLThread;
+
+.field public final synthetic b:I
+
+
+# direct methods
+.method public synthetic constructor <init>(Lorg/telegram/ui/Components/InstantCameraView$CameraGLThread;I)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lorg/telegram/ui/Components/wf;->a:Lorg/telegram/ui/Components/InstantCameraView$CameraGLThread;
+
+    iput p2, p0, Lorg/telegram/ui/Components/wf;->b:I
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final onFrameAvailable(Landroid/graphics/SurfaceTexture;)V
+    .locals 2
+
+    .line 1
+    iget-object v0, p0, Lorg/telegram/ui/Components/wf;->a:Lorg/telegram/ui/Components/InstantCameraView$CameraGLThread;
+
+    iget v1, p0, Lorg/telegram/ui/Components/wf;->b:I
+
+    invoke-static {v0, v1, p1}, Lorg/telegram/ui/Components/InstantCameraView$CameraGLThread;->d(Lorg/telegram/ui/Components/InstantCameraView$CameraGLThread;ILandroid/graphics/SurfaceTexture;)V
+
+    return-void
+.end method

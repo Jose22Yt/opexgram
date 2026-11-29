@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<appwidget-provider android:description="@0x7f0ff130"
+                    android:minWidth="250.0dp"
+                    android:minHeight="110.0dp"
+                    android:updatePeriodMillis="3600000"
+                    android:initialLayout="@layout/shortcut_widget_layout_2"
+                    android:configure="org.telegram.ui.ChatsWidgetConfigActivity"
+                    android:previewImage="@drawable/chats_widget_preview"
+                    android:autoAdvanceViewId="@id/list_view"
+                    android:resizeMode="horizontal|vertical"
+                    android:minResizeWidth="180.0dp"
+                    android:minResizeHeight="40.0dp"
+                    android:widgetCategory="home_screen"
+                    android:widgetFeatures="configuration_optional|reconfigurable"
+                    android:previewLayout="@layout/shortcut_widget_layout_preview"
+                    android:targetCellWidth="4"
+                    android:targetCellHeight="2" xmlns:android="http://schemas.android.com/apk/res/android" />

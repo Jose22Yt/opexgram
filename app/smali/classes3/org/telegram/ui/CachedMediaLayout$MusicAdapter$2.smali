@@ -1,0 +1,71 @@
+.class Lorg/telegram/ui/CachedMediaLayout$MusicAdapter$2;
+.super Lorg/telegram/ui/Cells/SharedAudioCell;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lorg/telegram/ui/CachedMediaLayout$MusicAdapter;->onCreateViewHolder(Landroid/view/ViewGroup;I)Landroidx/recyclerview/widget/q;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1
+    name = null
+.end annotation
+
+
+# instance fields
+.field final synthetic this$1:Lorg/telegram/ui/CachedMediaLayout$MusicAdapter;
+
+.field final synthetic val$cacheCell:Lorg/telegram/ui/CachedMediaLayout$CacheCell;
+
+
+# direct methods
+.method public constructor <init>(Lorg/telegram/ui/CachedMediaLayout$MusicAdapter;Landroid/content/Context;ILorg/telegram/ui/ActionBar/Theme$ResourcesProvider;Lorg/telegram/ui/CachedMediaLayout$CacheCell;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lorg/telegram/ui/CachedMediaLayout$MusicAdapter$2;->this$1:Lorg/telegram/ui/CachedMediaLayout$MusicAdapter;
+
+    .line 3
+    iput-object p5, p0, Lorg/telegram/ui/CachedMediaLayout$MusicAdapter$2;->val$cacheCell:Lorg/telegram/ui/CachedMediaLayout$CacheCell;
+
+    .line 5
+    invoke-direct {p0, p2, p3, p4}, Lorg/telegram/ui/Cells/SharedAudioCell;-><init>(Landroid/content/Context;ILorg/telegram/ui/ActionBar/Theme$ResourcesProvider;)V
+
+    .line 8
+    return-void
+.end method
+
+
+# virtual methods
+.method public didPressedButton()V
+    .locals 3
+
+    .line 1
+    iget-object v0, p0, Lorg/telegram/ui/CachedMediaLayout$MusicAdapter$2;->this$1:Lorg/telegram/ui/CachedMediaLayout$MusicAdapter;
+
+    .line 3
+    iget-object v0, v0, Lorg/telegram/ui/CachedMediaLayout$MusicAdapter;->this$0:Lorg/telegram/ui/CachedMediaLayout;
+
+    .line 5
+    iget-object v1, p0, Lorg/telegram/ui/CachedMediaLayout$MusicAdapter$2;->val$cacheCell:Lorg/telegram/ui/CachedMediaLayout$CacheCell;
+
+    .line 7
+    invoke-virtual {v1}, Landroid/view/View;->getTag()Ljava/lang/Object;
+
+    .line 10
+    move-result-object v1
+
+    .line 11
+    check-cast v1, Lorg/telegram/ui/Storage/CacheModel$FileInfo;
+
+    .line 13
+    iget-object v2, p0, Lorg/telegram/ui/CachedMediaLayout$MusicAdapter$2;->val$cacheCell:Lorg/telegram/ui/CachedMediaLayout$CacheCell;
+
+    .line 15
+    invoke-static {v0, v1, v2}, Lorg/telegram/ui/CachedMediaLayout;->access$700(Lorg/telegram/ui/CachedMediaLayout;Lorg/telegram/ui/Storage/CacheModel$FileInfo;Lorg/telegram/ui/CachedMediaLayout$CacheCell;)V
+
+    .line 18
+    return-void
+.end method

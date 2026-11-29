@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<FrameLayout android:orientation="horizontal"
+             android:id="@id/widget_edititem"
+             android:layout_width="fill_parent"
+             android:layout_height="44.0dp" xmlns:android="http://schemas.android.com/apk/res/android">
+  <TextView android:textColor="@color/widget_edit_text"
+            android:ellipsize="end"
+            android:gravity="center"
+            android:layout_gravity="center"
+            android:id="@id/widget_edititem_text"
+            android:background="@drawable/widget_edit"
+            android:paddingLeft="10.0dp"
+            android:paddingRight="10.0dp"
+            android:layout_width="wrap_content"
+            android:layout_height="24.0dp"
+            android:singleLine="true" />
+</FrameLayout>

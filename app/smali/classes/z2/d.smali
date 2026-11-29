@@ -1,0 +1,144 @@
+.class public final Lz2/d;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lz2/a;
+
+
+# instance fields
+.field public final a:I
+
+.field public final b:I
+
+.field public final c:I
+
+.field public final d:I
+
+.field public final e:I
+
+.field public final f:I
+
+
+# direct methods
+.method public constructor <init>(IIIIII)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 4
+    iput p1, p0, Lz2/d;->a:I
+
+    .line 6
+    iput p2, p0, Lz2/d;->b:I
+
+    .line 8
+    iput p3, p0, Lz2/d;->c:I
+
+    .line 10
+    iput p4, p0, Lz2/d;->d:I
+
+    .line 12
+    iput p5, p0, Lz2/d;->e:I
+
+    .line 14
+    iput p6, p0, Lz2/d;->f:I
+
+    .line 16
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a()I
+    .locals 3
+
+    .line 1
+    const v0, 0x73646976
+
+    .line 4
+    iget v1, p0, Lz2/d;->a:I
+
+    .line 6
+    if-eq v1, v0, :cond_2
+
+    .line 8
+    const v0, 0x73647561
+
+    .line 11
+    if-eq v1, v0, :cond_1
+
+    .line 13
+    const v0, 0x73747874
+
+    .line 16
+    if-eq v1, v0, :cond_0
+
+    .line 18
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    .line 20
+    const-string v2, "Found unsupported streamType fourCC: "
+
+    .line 22
+    invoke-direct {v0, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 25
+    invoke-static {v1}, Ljava/lang/Integer;->toHexString(I)Ljava/lang/String;
+
+    .line 28
+    move-result-object v1
+
+    .line 29
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 32
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 35
+    move-result-object v0
+
+    .line 36
+    const-string v1, "AviStreamHeaderChunk"
+
+    .line 38
+    invoke-static {v1, v0}, Lz1/a;->l(Ljava/lang/String;Ljava/lang/String;)V
+
+    .line 41
+    const/4 v0, -0x1
+
+    .line 42
+    return v0
+
+    .line 43
+    :cond_0
+    const/4 v0, 0x3
+
+    .line 44
+    return v0
+
+    .line 45
+    :cond_1
+    const/4 v0, 0x1
+
+    .line 46
+    return v0
+
+    .line 47
+    :cond_2
+    const/4 v0, 0x2
+
+    .line 48
+    return v0
+.end method
+
+.method public final getType()I
+    .locals 1
+
+    .line 1
+    const v0, 0x68727473
+
+    .line 4
+    return v0
+.end method

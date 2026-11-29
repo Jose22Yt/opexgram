@@ -1,0 +1,7 @@
+{
+  "version": 35,
+  "markers": [
+    "~~L8{\"backend\":\"cf\",\"compilation-mode\":\"release\",\"desugared-library-identifiers\":[\"com.tools.android:desugar_jdk_libs_configuration:2.1.5\"],\"has-checksums\":false,\"min-api\":23,\"version\":\"8.13.19\"}",
+    "~~R8{\"backend\":\"dex\",\"compilation-mode\":\"release\",\"has-checksums\":false,\"min-api\":23,\"r8-mode\":\"full\",\"version\":\"8.13.19\"}"
+  ]
+}

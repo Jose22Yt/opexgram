@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+  <item android:height="40.0dp"
+        android:width="40.0dp">
+    <shape android:shape="oval">
+      <solid android:color="#2ca5e0" />
+    </shape>
+  </item>
+  <item android:gravity="center"
+        android:height="24.0dp"
+        android:width="24.0dp"
+        android:drawable="@drawable/notification"
+        android:left="-2.0dp" />
+</layer-list>

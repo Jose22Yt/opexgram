@@ -1,0 +1,24 @@
+# Build outputs
+dist/
+build/
+*.apk
+*.apks
+*.idsig
+
+# Keystores & secrets (NEVER commit these!)
+*.jks
+*.keystore
+*.p12
+*.pem
+key.properties
+
+# Tools cache
+tools/
+app/.cache/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.iml
