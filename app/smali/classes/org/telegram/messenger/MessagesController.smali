@@ -134397,6 +134397,17 @@
 .method public isChatNoForwards(Lorg/telegram/tgnet/TLRPC$Chat;)Z
     .locals 2
 
+    invoke-static {}, Lcom/opexgram/ghost/GhostHooks;->shouldBypassNoForwards()Z
+
+    move-result v0
+
+    if-eqz v0, :ghost_nf_normal
+
+    const/4 v0, 0x0
+
+    return v0
+
+    :ghost_nf_normal
     if-nez p1, :cond_0
 
     const/4 p1, 0x0
@@ -141094,6 +141105,15 @@
 .method public markMessageContentAsRead(Lorg/telegram/messenger/MessageObject;)V
     .locals 11
 
+    invoke-static {p1}, Lcom/opexgram/ghost/GhostHooks;->shouldBlockReadContent(Lorg/telegram/messenger/MessageObject;)Z
+
+    move-result v0
+
+    if-eqz v0, :ghost_allow_read_content
+
+    return-void
+
+    :ghost_allow_read_content
     .line 1
     iget-boolean v0, p1, Lorg/telegram/messenger/MessageObject;->scheduled:Z
 
@@ -148557,6 +148577,21 @@
     .line 90
     check-cast v9, Lorg/telegram/tgnet/tl/TL_update$TL_updateDeleteMessages;
 
+    move-object/from16 v0, p0
+
+    iget v0, v0, Lorg/telegram/messenger/BaseController;->currentAccount:I
+
+    iget-object v2, v9, Lorg/telegram/tgnet/tl/TL_update$TL_updateDeleteMessages;->messages:Ljava/util/ArrayList;
+
+    invoke-static {v0, v2}, Lcom/opexgram/ghost/GhostHooks;->onDeleteMessagesUpdate(ILjava/util/ArrayList;)Z
+
+    move-result v0
+
+    if-eqz v0, :ghost_normal_del
+
+    goto/16 :goto_11
+
+    :ghost_normal_del
     if-nez v50, :cond_27
 
     .line 91
@@ -150950,6 +150985,25 @@
     invoke-static {v3, v4, v5}, Lorg/telegram/messenger/s;->r(Ljava/lang/StringBuilder;J)V
 
     :cond_8c
+    move-object/from16 v3, p0
+
+    iget v3, v3, Lorg/telegram/messenger/BaseController;->currentAccount:I
+
+    iget-wide v4, v0, Lorg/telegram/tgnet/tl/TL_update$TL_updateDeleteChannelMessages;->channel_id:J
+
+    iget-object v2, v0, Lorg/telegram/tgnet/tl/TL_update$TL_updateDeleteChannelMessages;->messages:Ljava/util/ArrayList;
+
+    invoke-static {v3, v4, v5, v2}, Lcom/opexgram/ghost/GhostHooks;->onDeleteChannelMessagesUpdate(IJLjava/util/ArrayList;)Z
+
+    move-result v3
+
+    if-eqz v3, :ghost_normal_ch_del
+
+    move-object v4, v1
+
+    goto :goto_2f
+
+    :ghost_normal_ch_del
     if-nez v50, :cond_8d
 
     .line 339

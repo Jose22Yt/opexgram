@@ -9503,6 +9503,15 @@
 
     .line 208
     :cond_a
+    invoke-static {}, Lcom/opexgram/ghost/GhostHooks;->shouldKeepSecretMediaOpen()Z
+
+    move-result p1
+
+    if-eqz p1, :ghost_close_ttl
+
+    return-void
+
+    :ghost_close_ttl
     invoke-virtual {p0, v1, v1}, Lorg/telegram/ui/SecretMediaViewer;->closePhoto(ZZ)Z
 
     .line 211
@@ -13114,6 +13123,10 @@
 
     .line 654
     const v2, -0x7ffedef8
+
+    invoke-static {v2}, Lcom/opexgram/ghost/GhostHooks;->filterWindowFlags(I)I
+
+    move-result v2
 
     .line 657
     iput v2, v1, Landroid/view/WindowManager$LayoutParams;->flags:I

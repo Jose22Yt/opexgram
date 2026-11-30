@@ -4374,6 +4374,15 @@
     .line 10
     if-eqz v2, :cond_2
 
+    invoke-static {v0, v2}, Lcom/opexgram/ghost/GhostHooks;->shouldBlockRequest(ILorg/telegram/tgnet/TLObject;)Z
+
+    move-result v3
+
+    if-eqz v3, :ghost_allow_req
+
+    goto :cond_0
+
+    :ghost_allow_req
     .line 12
     sget-object v3, Lxb/w;->a:Ljava/util/Set;
 

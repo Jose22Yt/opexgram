@@ -62254,6 +62254,12 @@
     .line 1218
     :cond_33
     :goto_13
+    move-object/from16 v8, p1
+
+    invoke-static {v0, v8, v6}, Lcom/opexgram/ghost/GhostHooks;->decorateTimeString(Lorg/telegram/ui/Cells/ChatMessageCell;Lorg/telegram/messenger/MessageObject;Ljava/lang/CharSequence;)Ljava/lang/CharSequence;
+
+    move-result-object v6
+
     iput-object v6, v0, Lorg/telegram/ui/Cells/ChatMessageCell;->currentTimeString:Ljava/lang/CharSequence;
 
     .line 1220
@@ -131397,6 +131403,8 @@
 
     .line 1
     invoke-direct {p0, p1, p2, v0}, Lorg/telegram/ui/Cells/ChatMessageCell;->drawBackgroundInternal(Landroid/graphics/Canvas;ZZ)Z
+
+    invoke-static {p0, p1}, Lcom/opexgram/ghost/GhostHooks;->drawDeletedBubbleOverlay(Lorg/telegram/ui/Cells/ChatMessageCell;Landroid/graphics/Canvas;)V
 
     return-void
 .end method

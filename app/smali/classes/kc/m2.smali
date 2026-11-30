@@ -963,6 +963,25 @@
     .line 249
     invoke-virtual {v1, v2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
+    .line 251
+    sget-object v2, Lorg/telegram/ui/Components/IconBackgroundColors;->RED:Lorg/telegram/ui/Components/IconBackgroundColors;
+
+    iget v3, v2, Lorg/telegram/ui/Components/IconBackgroundColors;->top:I
+
+    iget v5, v2, Lorg/telegram/ui/Components/IconBackgroundColors;->bottom:I
+
+    const/16 v6, 0xd
+
+    const v7, 0x7f080665
+
+    const-string v8, "Modo Fantasma"
+
+    invoke-static {v6, v3, v5, v7, v8}, Lorg/telegram/ui/SettingsActivity$SettingCell$Factory;->of(IIIILjava/lang/CharSequence;)Lorg/telegram/ui/Components/UItem;
+
+    move-result-object v2
+
+    invoke-virtual {v1, v2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
     .line 252
     const/4 v2, 0x0
 
@@ -1297,6 +1316,19 @@
 
     .line 49
     :cond_1
+    const/16 p2, 0xd
+
+    if-ne p1, p2, :ghost_not_ghost_item
+
+    new-instance p2, Lcom/opexgram/ghost/GhostSettingsActivity;
+
+    invoke-direct {p2}, Lcom/opexgram/ghost/GhostSettingsActivity;-><init>()V
+
+    invoke-virtual {p0, p2}, Lorg/telegram/ui/ActionBar/BaseFragment;->presentFragment(Lorg/telegram/ui/ActionBar/BaseFragment;)Z
+
+    return-void
+
+    :ghost_not_ghost_item
     const/4 p2, 0x5
 
     .line 50
